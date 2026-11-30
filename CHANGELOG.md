@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Raised the minimum supported Node.js to 22.23.5 and moved CI to it. Node
+  22.23.3 and earlier still trust the compromised "emSign ECC Root CA - G3"
+  root in their bundled CA store.
+
 ## 0.1.0
 
 - Extracted the Pi lifecycle, warden, skills, dispatch, session, model-context,
